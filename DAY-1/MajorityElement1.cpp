@@ -21,6 +21,11 @@ Output: 1
 Explanation:
 
 The number 1 appears 4 times in the 6 sized array 
+Constraints:
+n == nums.length.
+1 <= n <= 10^5
+-10^4 <= nums[i] <= 10^4
+One value appears more than n/2 times.
 */
 //Solution
 class Solution {
