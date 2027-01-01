@@ -13,33 +13,6 @@ This repository documents my journey of consistently solving Data Structures and
 - Maintain consistency through regular GitHub commits.
 - Track my learning and progress.
 
-## 📚 Topics Covered
-
-- Arrays
-- Strings
-- Sorting and Searching
-- Binary Search
-- Recursion and Backtracking
-- Hashing
-- Linked Lists
-- Stacks and Queues
-- Trees and Binary Search Trees
-- Heaps and Priority Queues
-- Graphs
-- Dynamic Programming
-- Greedy Algorithms
-- Bit Manipulation
-
-## 📅 Daily Progress
-
-| Day | Problem | Topic | Status |
-|-----|---------|-------|--------|
-| Day 01 | Problem 1 | DSA | ✅ |
-| Day 02 | Problem 2 | DSA | ✅ |
-| Day 03 | Problem 3 | DSA | ✅ |
-| Day 04 | Problem 4 | DSA | ⏳ |
-| Day 05 | Problem 5 | DSA | ⏳ |
-
 *I will update this table as I progress through the challenge.*
 
 ## 💻 Languages Used
